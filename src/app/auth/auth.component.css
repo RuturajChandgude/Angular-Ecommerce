@@ -1,0 +1,31 @@
+.login-container, .register-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-card, .register-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.login-title, .register-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-button, .register-button {
+  width: 100%;
+}
+ .custom-snackbar {
+  background-color: #4CAF50; /* Green background */
+  color: white;              /* White text */
+  font-weight: bold;
+  text-align: center;
+}

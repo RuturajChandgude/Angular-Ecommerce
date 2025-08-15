@@ -1,0 +1,226 @@
+{
+  "carts": [
+    {
+      "id": "1",
+      "name": "T-shirt",
+      "price": 599,
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1rOoHaYPlldOcYLqgwZxdFokKLxpsL5odaTGdLPFh6zzFVH0fSqP4y_CoszPt5xsii_MirukXFMjmwukDT-Z7gEBzzBayUHA3zQoEAzM",
+      "offer": "20% OFF"
+    },
+    {
+      "id": "2",
+      "name": "Jeans",
+      "price": 999,
+      "imageUrl": "https://americanmadness.co.uk/cdn/shop/files/1744898562946_edited_a1be1ed1_f9a5_4bb1_8b93_55006cdf127e_823x.webp?v=1744898883",
+      "offer": "30% OFF"
+    },
+    {
+      "id": "3",
+      "name": "Hoodie",
+      "price": 1299,
+      "imageUrl": "https://nobero.com/cdn/shop/files/olive.jpg?v=1727093459",
+      "offer": "20% OFF"
+    },
+    {
+      "id": "4",
+      "name": "Jacket",
+      "price": 1199,
+      "imageUrl": "https://m.media-amazon.com/images/I/61ux7FZUs-L._SX679_.jpg",
+      "offer": "20% OFF"
+    },
+    {
+      "id": "5",
+      "name": "Shirts",
+      "price": 1199,
+      "imageUrl": "https://m.media-amazon.com/images/I/816aSLXM-1L._SY879_.jpg",
+      "offer": "25% OFF"
+    },
+    {
+      "id": "6",
+      "name": "Shorts",
+      "price": 499,
+      "imageUrl": "https://imagescdn.pantaloons.com/img/app/product/1/1018836-13894415.jpg?auto=format&w=450",
+      "offer": "20% OFF"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "id": "9acf",
+      "products": []
+    },
+    {
+      "id": "75fc",
+      "products": [
+        {
+          "id": "1",
+          "name": "T-shirt",
+          "price": 599,
+          "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1rOoHaYPlldOcYLqgwZxdFokKLxpsL5odaTGdLPFh6zzFVH0fSqP4y_CoszPt5xsii_MirukXFMjmwukDT-Z7gEBzzBayUHA3zQoEAzM",
+          "offer": "20% OFF",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Jeans",
+          "price": 999,
+          "imageUrl": "https://americanmadness.co.uk/cdn/shop/files/1744898562946_edited_a1be1ed1_f9a5_4bb1_8b93_55006cdf127e_823x.webp?v=1744898883",
+          "offer": "30% OFF",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ed37",
+      "products": [
+        {
+          "id": "1",
+          "name": "T-shirt",
+          "price": 599,
+          "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1rOoHaYPlldOcYLqgwZxdFokKLxpsL5odaTGdLPFh6zzFVH0fSqP4y_CoszPt5xsii_MirukXFMjmwukDT-Z7gEBzzBayUHA3zQoEAzM",
+          "offer": "20% OFF",
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "Jacket",
+          "price": 1199,
+          "imageUrl": "https://m.media-amazon.com/images/I/61ux7FZUs-L._SX679_.jpg",
+          "offer": "20% OFF",
+          "quantity": 2
+        },
+        {
+          "id": "5",
+          "name": "Shirts",
+          "price": 1199,
+          "imageUrl": "https://m.media-amazon.com/images/I/816aSLXM-1L._SY879_.jpg",
+          "offer": "25% OFF",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "1929",
+      "products": [
+        {
+          "id": "5",
+          "name": "Shirts",
+          "price": 1199,
+          "imageUrl": "https://m.media-amazon.com/images/I/816aSLXM-1L._SY879_.jpg",
+          "offer": "25% OFF",
+          "quantity": 2
+        },
+        {
+          "id": "6",
+          "name": "Shorts",
+          "price": 499,
+          "imageUrl": "https://imagescdn.pantaloons.com/img/app/product/1/1018836-13894415.jpg?auto=format&w=450",
+          "offer": "20% OFF",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "3630",
+      "products": [
+        {
+          "id": "3",
+          "name": "Hoodie",
+          "price": 1299,
+          "imageUrl": "https://nobero.com/cdn/shop/files/olive.jpg?v=1727093459",
+          "offer": "20% OFF",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "dcc0",
+      "products": [
+        {
+          "id": "1",
+          "name": "T-shirt",
+          "price": 599,
+          "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1rOoHaYPlldOcYLqgwZxdFokKLxpsL5odaTGdLPFh6zzFVH0fSqP4y_CoszPt5xsii_MirukXFMjmwukDT-Z7gEBzzBayUHA3zQoEAzM",
+          "offer": "20% OFF",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "e1c9",
+      "products": [
+        {
+          "id": "2",
+          "name": "Jeans",
+          "price": 999,
+          "imageUrl": "https://americanmadness.co.uk/cdn/shop/files/1744898562946_edited_a1be1ed1_f9a5_4bb1_8b93_55006cdf127e_823x.webp?v=1744898883",
+          "offer": "30% OFF",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "de34",
+      "products": [
+        {
+          "id": "1",
+          "name": "T-shirt",
+          "price": 599,
+          "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1rOoHaYPlldOcYLqgwZxdFokKLxpsL5odaTGdLPFh6zzFVH0fSqP4y_CoszPt5xsii_MirukXFMjmwukDT-Z7gEBzzBayUHA3zQoEAzM",
+          "offer": "20% OFF",
+          "quantity": 2
+        },
+        {
+          "id": "2",
+          "name": "Jeans",
+          "price": 999,
+          "imageUrl": "https://americanmadness.co.uk/cdn/shop/files/1744898562946_edited_a1be1ed1_f9a5_4bb1_8b93_55006cdf127e_823x.webp?v=1744898883",
+          "offer": "30% OFF",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Hoodie",
+          "price": 1299,
+          "imageUrl": "https://nobero.com/cdn/shop/files/olive.jpg?v=1727093459",
+          "offer": "20% OFF",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "7d40",
+      "products": [
+        {
+          "id": "2",
+          "name": "Jeans",
+          "price": 999,
+          "imageUrl": "https://americanmadness.co.uk/cdn/shop/files/1744898562946_edited_a1be1ed1_f9a5_4bb1_8b93_55006cdf127e_823x.webp?v=1744898883",
+          "offer": "30% OFF",
+          "quantity": 2
+        },
+        {
+          "id": "3",
+          "name": "Hoodie",
+          "price": 1299,
+          "imageUrl": "https://nobero.com/cdn/shop/files/olive.jpg?v=1727093459",
+          "offer": "20% OFF",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "a4eb",
+      "products": [
+        {
+          "id": "1",
+          "name": "T-shirt",
+          "price": 599,
+          "imageUrl": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1rOoHaYPlldOcYLqgwZxdFokKLxpsL5odaTGdLPFh6zzFVH0fSqP4y_CoszPt5xsii_MirukXFMjmwukDT-Z7gEBzzBayUHA3zQoEAzM",
+          "offer": "20% OFF",
+          "quantity": 2
+        }
+      ]
+    }
+  ]
+}

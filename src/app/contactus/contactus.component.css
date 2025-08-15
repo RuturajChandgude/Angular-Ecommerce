@@ -1,0 +1,68 @@
+.contact-wrapper {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #81b9e3, #5e98f1);
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  animation: fadeSlideUp 0.6s ease-out;
+  color: #333;
+}
+
+.contact-wrapper h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 2px #00000050;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+mat-form-field {
+  background: #ffffffcc;
+  border-radius: 8px;
+  padding: 4px 8px;
+}
+
+mat-label {
+  font-weight: 600;
+  color: #444;
+}
+
+input, textarea {
+  font-size: 16px;
+}
+
+button[type="submit"] {
+  align-self: center;
+  padding: 12px 28px;
+  font-weight: bold;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #ff3b2e;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* @keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} */

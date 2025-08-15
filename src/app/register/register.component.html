@@ -1,0 +1,50 @@
+<div class="register-container">
+  <mat-card class="register-card mat-elevation-z6">
+    <h2 class="register-title">Create an Account</h2>
+ 
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+ 
+      <!-- Username -->
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Username</mat-label>
+        <input matInput formControlName="username" placeholder="Enter your username">
+        <mat-error *ngIf="f['username'].hasError('required')">Username is required</mat-error>
+        <mat-error *ngIf="f['username'].hasError('minlength')">
+          Username must be at least 3 characters
+        </mat-error>
+      </mat-form-field>
+ 
+      <!-- Email -->
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email" placeholder="Enter your email">
+        <mat-error *ngIf="f['email'].hasError('required')">Email is required</mat-error>
+        <mat-error *ngIf="f['email'].hasError('email')">Enter a valid email</mat-error>
+      </mat-form-field>
+ 
+      <!-- Password -->
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" formControlName="password" placeholder="Enter password">
+        <mat-error *ngIf="f['password'].hasError('required')">Password is required</mat-error>
+        <mat-error *ngIf="f['password'].hasError('minlength')">
+          Password must be at least 6 characters
+        </mat-error>
+      </mat-form-field>
+ 
+      <!-- Confirm Password -->
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Confirm Password</mat-label>
+        <input matInput type="password" formControlName="confirmPassword" placeholder="Confirm password">
+        <mat-error *ngIf="f['confirmPassword'].hasError('required')">Confirm password is required</mat-error>
+        <mat-error *ngIf="registerForm.errors?.['notSame']">
+          Passwords do not match
+        </mat-error>
+      </mat-form-field>
+ 
+      <button routerLink="/login" mat-raised-button color="primary" class="register-button" type="submit">
+        Register
+      </button>
+    </form>
+  </mat-card>
+</div>

@@ -1,0 +1,171 @@
+/* .purchase-wrapper {
+  padding: 30px;
+  background: #f4f4f4;
+}
+ 
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+ 
+.cart-card {
+  padding: 12px;
+}
+ 
+.product-image {
+  height: 180px;
+  object-fit: cover;
+}
+ 
+.quantity-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+ 
+.qty-number {
+  width: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+ 
+.checkout-box {
+  margin-top: 30px;
+  text-align: right;
+} */
+ /* .cart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-card {
+  width: 90%;
+  max-width: 600px;
+  padding: 16px;
+}
+
+.cart-content {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.product-image {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.quantity-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.qty-input {
+  width: 60px;
+}
+
+.cart-summary {
+  text-align: center;
+  margin-top: 20px;
+} */
+
+
+/* .cart-card {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 16px;
+}
+
+.product-image {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.quantity-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.qty-input {
+  width: 60px;
+}
+
+.cart-summary {
+  text-align: center;
+  margin-top: 20px;
+} */
+
+
+.purchase-wrapper {
+  padding: 30px;
+  background: #f9f9f9;
+}
+
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.cart-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cart-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-details {
+  margin-top: 12px;
+}
+
+.quantity-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.qty-input {
+  width: 60px;
+}
+
+.cart-summary {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.cart-summary h2 {
+  margin-bottom: 16px;
+}
